@@ -43,3 +43,5 @@ Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga me
 * Jika belum terdapat region yang sama didalam C simpan variabel region dan unit.
 * Jika terdapat region yang sama dalam C maka jumlahkan unit.
 
+https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr1.PNG
+https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr1.PNG
