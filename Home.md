@@ -34,3 +34,23 @@ Tahapan yang dapat kita lakukan adalah sebagi berikut:
 * Menentukan teknik visualisasi. Teknik visualisasi merupakan bentuk visual yang digunakan untuk menampilkan data. Secara umum teknik visualisasi terdiri dari Pie Chart (diagram lingkaran), Bar Chart (diagram batang), line chart (diagram garis), atau gabungan antara bar chart dan line chart.
 * Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari setiap visualisasi pada layar utama visualisasi agar pengguna dapat menerima sejumlah besar informasi sekaligus.
 
+### Format Tabulasi
+
+Format tabulasi yang kita harapkan adalah:
+
+Central n
+***
+West n
+***
+East n
+
+### Algoritma Konversi
+
+Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga menjadi tabulasi yang diharapkan. Ikuti algoritma berikut untuk membuatnya:
+
+* Buatlah variabel array C.
+* Lakukan perulangan untuk setiap data.
+* Jika belum terdapat region yang sama didalam C simpan variabel region dan unit.
+* Jika terdapat region yang sama dalam C maka jumlahkan unit.
+
+Algoritma diatas kita konversi dalam PHP:
