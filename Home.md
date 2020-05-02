@@ -43,9 +43,20 @@ Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga me
 * Jika belum terdapat region yang sama didalam C simpan variabel region dan unit.
 * Jika terdapat region yang sama dalam C maka jumlahkan unit.
 
+Pertama kita atur layout pada file visin.php di folder views.
 ![](https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr1.PNG)
+
+Kemudian mengambil data dari variable php
 ![](https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr2.PNG)
+
+Untuk menggambar grafik maka, seperti code dibawah ini:
 ![](https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr3.PNG)
+
+Menentukan pemakaian/pemilihan chart
 ![](https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr4.PNG)
+
+Penambahan fungsi untuk grafik yang akan dibuat
 ![](https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr5.PNG)
+
+Hasil output seperti dibawah ini:
 ![](https://github.com/nitarosiana/Visualisasi-Informasi/blob/master/gmbr6.PNG)
