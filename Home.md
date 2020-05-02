@@ -25,3 +25,12 @@ Tujuan utama dari visualisasi data adalah untuk mengkomunikasikan informasi seca
 * PHP (otomatis tersedia jika menggunakan Xampp).
 * Mysql (otomatis tersedia jika menggunakan Xampp).
 
+### Tahapan Visualisasi
+
+Tahapan yang dapat kita lakukan adalah sebagi berikut:
+* Menentukan data row yang akan kita olah. Data row merupakan sekumpulan baris data yang memuat beberapa variabel informasi.Tahap pertama yang harus kita siapkan dalam visualisasi data adalah memastikan bahwa data yang kita miliki sudah dalam bentuk terstruktur dalam baris data.
+* Menyusun problem statement yang dapat menggambarkan informasi apa saja yang akan disampaikan kepada pengguna.
+* Membuat data tabel dalam format cross tabulation. Langkah berikutnya adalah menyusun cross tabulation berdasarkan baris data dan problem statement. Satu probem statement akan menghasilkan satu cross tabulation. Mungkin tahap ini akan memerlukan algoritma untuk membuat data row menjadi format cross tabulation yang kita inginkan.
+* Menentukan teknik visualisasi. Teknik visualisasi merupakan bentuk visual yang digunakan untuk menampilkan data. Secara umum teknik visualisasi terdiri dari Pie Chart (diagram lingkaran), Bar Chart (diagram batang), line chart (diagram garis), atau gabungan antara bar chart dan line chart.
+* Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari setiap visualisasi pada layar utama visualisasi agar pengguna dapat menerima sejumlah besar informasi sekaligus.
+
