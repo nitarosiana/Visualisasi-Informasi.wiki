@@ -1,8 +1,8 @@
-### UTS - VISUALISASI INFORMASI
+# UTS - VISUALISASI INFORMASI
 ***
 
 Visualisasi Data adalah proses menampilkan data / informasi dalam grafik grafik, angka dan bar. Visualisasi Data biasanya dicapai dengan mengekstraksi data dari sistem TI yang mendasarinya. Data ini umumnya dalam bentuk angka, statistik, dan aktivitas keseluruhan. Data diproses menggunakan perangkat lunak Visualisasi Data dan ditampilkan di dasbor sistem.
 
-# Tujuan Visualisasi Data
+### Tujuan Visualisasi Data
 
 Tujuan utama dari visualisasi data adalah untuk mengkomunikasikan informasi secara jelas dan efisien kepada pengguna lewat grafik informasi yang dipilih, seperti tabel dan grafik. Visualisasi yang efektif membantu pengguna dalam menganalisis dan penalaran tentang data dan bukti. Ia membuat data yang kompleks bisa diakses, dipahami dan berguna
