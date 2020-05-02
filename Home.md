@@ -13,3 +13,15 @@ Tujuan utama dari visualisasi data adalah untuk mengkomunikasikan informasi seca
 * Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
 * Membantu pengguna untuk menentukan keputusan.
 
+### Framework yang digunakan pada visualisasi data ini adalah:
+
+* Codeigniter v3.x.x (PHP Framework)
+* Uikit v3.x.x (UI Framework)
+* Google Charts (Visualization Framework)
+
+### Syarat Pengembangan
+
+* Web Service (Misal: Apache). Jika belum memiliki, Anda dapat memasangnya melalui pihak ketiga misalnya Xampp.
+* PHP (otomatis tersedia jika menggunakan Xampp).
+* Mysql (otomatis tersedia jika menggunakan Xampp).
+
