@@ -6,3 +6,10 @@ Visualisasi Data adalah proses menampilkan data / informasi dalam grafik grafik,
 ### Tujuan Visualisasi Data
 
 Tujuan utama dari visualisasi data adalah untuk mengkomunikasikan informasi secara jelas dan efisien kepada pengguna lewat grafik informasi yang dipilih, seperti tabel dan grafik. Visualisasi yang efektif membantu pengguna dalam menganalisis dan penalaran tentang data dan bukti. Ia membuat data yang kompleks bisa diakses, dipahami dan berguna
+
+### Manfaat dari visualisasi data diantaranya adalah:
+
+* Memudahkan pengguna melihat, menjelajahi, dan memahami sejumlah informasi sekaligus.
+* Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
+* Membantu pengguna untuk menentukan keputusan.
+
